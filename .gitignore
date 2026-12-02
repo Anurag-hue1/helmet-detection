@@ -6,3 +6,4 @@ data/
 runs/
 *.mp4
 .ipynb_checkpoints/
+*.zip

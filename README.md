@@ -10,3 +10,9 @@ Work in progress (Day 1: setup)
 - [ ] FastAPI inference endpoint
 - [ ] Streamlit dashboard with violation logging
 - [ ] Docker + deployment on Hugging Face Spaces
+
+## Dataset
+Source: Roboflow Universe (juhee-lee/helmet-uayxo, v8, CC BY 4.0)
+Classes: helmet, non-helmet
+Split by source image (augmented copies never leak across splits)
+Train: 6,651 images | Valid: 855 images | Test: 837 images

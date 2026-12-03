@@ -2,12 +2,12 @@ train: ../train/images
 val: ../valid/images
 test: ../test/images
 
-nc: 2
-names: ['helmet', 'non-helmet']
+nc: 1
+names: ['without helmet']
 
 roboflow:
-  workspace: juhee-lee
-  project: helmet-uayxo
-  version: 8
+  workspace: damon-3e7ye
+  project: without-helmet-eq4rc
+  version: 1
   license: CC BY 4.0
-  url: https://universe.roboflow.com/juhee-lee/helmet-uayxo/dataset/8
+  url: https://universe.roboflow.com/damon-3e7ye/without-helmet-eq4rc/dataset/1

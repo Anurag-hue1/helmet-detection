@@ -7,3 +7,9 @@ runs/
 *.mp4
 .ipynb_checkpoints/
 *.zip
+data_raw/
+data_v2/
+data_raw/
+data_v2/
+
+test_photos/

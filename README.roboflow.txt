@@ -1,8 +1,8 @@
 
-Helmet - v8 2022-06-16 10:47pm
+without helmet - v1 2025-10-23 6:44pm
 ==============================
 
-This dataset was exported via roboflow.com on November 17, 2025 at 12:28 AM GMT
+This dataset was exported via roboflow.com on February 9, 2026 at 11:54 AM GMT
 
 Roboflow is an end-to-end computer vision platform that helps you
 * collaborate with your team on computer vision projects
@@ -17,14 +17,14 @@ visit https://github.com/roboflow/notebooks
 
 To find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com
 
-The dataset includes 8364 images.
-Helmet are annotated in YOLOv8 format.
+The dataset includes 7310 images.
+Objects are annotated in YOLOv8 format.
 
 The following pre-processing was applied to each image:
 * Auto-orientation of pixel data (with EXIF-orientation stripping)
-* Resize to 416x416 (Stretch)
+* Resize to 640x640 (Stretch)
 
 The following augmentation was applied to create 3 versions of each source image:
-* Equal probability of one of the following 90-degree rotations: none, clockwise, counter-clockwise, upside-down
+* Random brigthness adjustment of between -21 and +21 percent
 
 
